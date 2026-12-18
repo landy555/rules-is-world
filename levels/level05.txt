@@ -1,0 +1,14 @@
+name: Compound
+name_zh: 复合
+hint: Stack properties: WALL IS STOP AND PUSH.
+map:
+BIY..WIS..FIV..
+.............P.
+.......w.......
+.......w.w.....
+.......wAw.....
+.......w.w.wwww
+.......w.w.w..w
+...b...w.w.wf.w
+...........w..w
+...........wwww
